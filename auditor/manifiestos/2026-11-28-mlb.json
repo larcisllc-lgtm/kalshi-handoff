@@ -1,0 +1,12 @@
+{
+  "modelo": "MLB",
+  "fecha": "2026-11-28",
+  "corrida_ts": "2026-11-28T14:05:26-0800",
+  "precios_ts": null,
+  "hash_salida_motor": "b473eb38d624f9a8",
+  "archivo_predicciones": "2026-11-28-mlb.md",
+  "tickers": [],
+  "picks": [],
+  "descartados": [],
+  "candidatos_limpios": []
+}
