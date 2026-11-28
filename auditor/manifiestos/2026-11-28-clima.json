@@ -1,0 +1,152 @@
+{
+  "modelo": "CLIMA",
+  "fecha": "2026-11-28",
+  "corrida_ts": "2026-11-28T10:39:09-0800",
+  "precios_ts": "2026-11-28T18:39:04+0000",
+  "hash_salida_motor": "b3ac3588047ba878",
+  "archivo_predicciones": "2026-11-28-clima.md",
+  "tickers": [
+    "KXHIGHAUS-26NOV28-B75.5",
+    "KXHIGHPHIL-26NOV28-B52.5"
+  ],
+  "picks": [
+    {
+      "ticker": "KXHIGHAUS-26NOV28-B75.5",
+      "lado": "NO",
+      "mercado": "75° to 76°",
+      "entrada": 60,
+      "p_mod": 88,
+      "edge": 28,
+      "tp": 73,
+      "stop": 47,
+      "max_pagable": 88,
+      "tamano": 11.6,
+      "razonamiento": "AUS maxima 2026-11-28 — NO \"75° to 76°\" a 60c; ensemble n=119 media 72.5deg, NWS 74deg, confianza alta; edge +28c",
+      "partido": "AUS",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 1
+    },
+    {
+      "ticker": "KXHIGHPHIL-26NOV28-B52.5",
+      "lado": "NO",
+      "mercado": "52° to 53°",
+      "entrada": 78,
+      "p_mod": 88,
+      "edge": 10,
+      "tp": 95,
+      "stop": 61,
+      "max_pagable": 88,
+      "tamano": 3.63,
+      "razonamiento": "PHIL maxima 2026-11-28 — NO \"52° to 53°\" a 78c; ensemble n=119 media 54.9deg, NWS 54deg, confianza media; edge +10c",
+      "partido": "PHIL",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 2
+    }
+  ],
+  "descartados": [
+    {
+      "ticker": "KXHIGHLAX-26NOV28-B73.5",
+      "mercado": "73° to 74°",
+      "entrada": 36,
+      "p_mod": 90,
+      "edge": 54,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHLAX-26NOV28-B75.5",
+      "mercado": "75° to 76°",
+      "entrada": 82,
+      "p_mod": 98,
+      "edge": 16,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHLAX-26NOV28-T73",
+      "mercado": "72° or below",
+      "entrada": 8,
+      "p_mod": 89,
+      "edge": 81,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHAUS-26NOV28-B71.5",
+      "mercado": "71° to 72°",
+      "entrada": 3,
+      "p_mod": 39,
+      "edge": 36,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "AUS"
+    },
+    {
+      "ticker": "KXHIGHAUS-26NOV28-B73.5",
+      "mercado": "73° to 74°",
+      "entrada": 47,
+      "p_mod": 65,
+      "edge": 18,
+      "motivo": "flag: BORDE-CERCANO(0.26°-del-corte)",
+      "partido": "AUS"
+    },
+    {
+      "ticker": "KXHIGHAUS-26NOV28-T71",
+      "mercado": "70° or below",
+      "entrada": 1,
+      "p_mod": 12,
+      "edge": 11,
+      "motivo": "flag: SIN-RECORRIDO(TP 1¢ = entrada 1¢)",
+      "partido": "AUS"
+    },
+    {
+      "ticker": "KXHIGHPHIL-26NOV28-B54.5",
+      "mercado": "54° to 55°",
+      "entrada": 39,
+      "p_mod": 53,
+      "edge": 14,
+      "motivo": "flag: BORDE-CERCANO(0.23°-del-corte)",
+      "partido": "PHIL"
+    },
+    {
+      "ticker": "KXHIGHPHIL-26NOV28-B56.5",
+      "mercado": "56° to 57°",
+      "entrada": 7,
+      "p_mod": 36,
+      "edge": 29,
+      "motivo": "flag: BORDE-CERCANO(0.23°-del-corte)",
+      "partido": "PHIL"
+    }
+  ],
+  "candidatos_limpios": [
+    {
+      "ticker": "KXHIGHAUS-26NOV28-B75.5",
+      "lado": "NO",
+      "mercado": "75° to 76°",
+      "entrada": 60,
+      "p_mod": 88,
+      "edge": 28,
+      "tp": 73,
+      "stop": 47,
+      "max_pagable": 88,
+      "tamano": 11.6,
+      "partido": "AUS",
+      "flags": ""
+    },
+    {
+      "ticker": "KXHIGHPHIL-26NOV28-B52.5",
+      "lado": "NO",
+      "mercado": "52° to 53°",
+      "entrada": 78,
+      "p_mod": 88,
+      "edge": 10,
+      "tp": 95,
+      "stop": 61,
+      "max_pagable": 88,
+      "tamano": 3.63,
+      "partido": "PHIL",
+      "flags": ""
+    }
+  ]
+}
