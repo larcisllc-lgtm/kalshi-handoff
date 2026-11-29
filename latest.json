@@ -1,43 +1,6 @@
 {
-  "generado_ts": "2026-11-29T10:58:41-0800",
-  "motor": "CLIMA",
+  "generado_ts": "2026-11-29T14:05:55-0800",
+  "motor": "MLB",
   "fecha": "2026-11-29",
-  "tickets": [
-    {
-      "ticker": "KXHIGHCHI-26NOV29-B50.5",
-      "mercado": "50° to 51°",
-      "lado": "YES",
-      "entrada_sugerida_c": 3,
-      "prob_modelo": 12,
-      "edge_c": 9,
-      "max_pagable_c": 12,
-      "partido": "CHI",
-      "sharp_ok": true,
-      "sharp_nota": "sin sharp aplicable (clima)"
-    },
-    {
-      "ticker": "KXHIGHNY-26NOV29-B59.5",
-      "mercado": "59° to 60°",
-      "lado": "NO",
-      "entrada_sugerida_c": 89,
-      "prob_modelo": 100,
-      "edge_c": 11,
-      "max_pagable_c": 100,
-      "partido": "NY",
-      "sharp_ok": true,
-      "sharp_nota": "sin sharp aplicable (clima)"
-    },
-    {
-      "ticker": "KXHIGHDEN-26NOV29-B52.5",
-      "mercado": "52° to 53°",
-      "lado": "YES",
-      "entrada_sugerida_c": 3,
-      "prob_modelo": 11,
-      "edge_c": 8,
-      "max_pagable_c": 11,
-      "partido": "DEN",
-      "sharp_ok": true,
-      "sharp_nota": "sin sharp aplicable (clima)"
-    }
-  ]
+  "tickets": []
 }
