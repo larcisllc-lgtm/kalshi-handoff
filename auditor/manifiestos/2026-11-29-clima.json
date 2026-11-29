@@ -1,0 +1,202 @@
+{
+  "modelo": "CLIMA",
+  "fecha": "2026-11-29",
+  "corrida_ts": "2026-11-29T10:58:41-0800",
+  "precios_ts": "2026-11-29T18:58:37+0000",
+  "hash_salida_motor": "db03e6d001242c25",
+  "archivo_predicciones": "2026-11-29-clima.md",
+  "tickers": [
+    "KXHIGHCHI-26NOV29-B50.5",
+    "KXHIGHNY-26NOV29-B59.5",
+    "KXHIGHDEN-26NOV29-B52.5"
+  ],
+  "picks": [
+    {
+      "ticker": "KXHIGHCHI-26NOV29-B50.5",
+      "lado": "YES",
+      "mercado": "50° to 51°",
+      "entrada": 3,
+      "p_mod": 12,
+      "edge": 9,
+      "tp": 4,
+      "stop": 2,
+      "max_pagable": 12,
+      "tamano": 1.52,
+      "razonamiento": "CHI maxima 2026-11-29 — YES \"50° to 51°\" a 3c; ensemble n=119 media 47.9deg, NWS 47deg, confianza alta; edge +9c",
+      "partido": "CHI",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 1
+    },
+    {
+      "ticker": "KXHIGHNY-26NOV29-B59.5",
+      "lado": "NO",
+      "mercado": "59° to 60°",
+      "entrada": 89,
+      "p_mod": 100,
+      "edge": 11,
+      "tp": 97,
+      "stop": 69,
+      "max_pagable": 100,
+      "tamano": 16.42,
+      "razonamiento": "NY maxima 2026-11-29 — NO \"59° to 60°\" a 89c; ensemble n=119 media 53.4deg, NWS 54deg, confianza alta; edge +11c",
+      "partido": "NY",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 2
+    },
+    {
+      "ticker": "KXHIGHDEN-26NOV29-B52.5",
+      "lado": "YES",
+      "mercado": "52° to 53°",
+      "entrada": 3,
+      "p_mod": 11,
+      "edge": 8,
+      "tp": 4,
+      "stop": 2,
+      "max_pagable": 11,
+      "tamano": 1.35,
+      "razonamiento": "DEN maxima 2026-11-29 — YES \"52° to 53°\" a 3c; ensemble n=119 media 49.8deg, NWS 49deg, confianza alta; edge +8c",
+      "partido": "DEN",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 3
+    }
+  ],
+  "descartados": [
+    {
+      "ticker": "KXHIGHLAX-26NOV29-B72.5",
+      "mercado": "72° to 73°",
+      "entrada": 32,
+      "p_mod": 72,
+      "edge": 40,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHLAX-26NOV29-T70",
+      "mercado": "69° or below",
+      "entrada": 1,
+      "p_mod": 50,
+      "edge": 49,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHCHI-26NOV29-B46.5",
+      "mercado": "46° to 47°",
+      "entrada": 1,
+      "p_mod": 34,
+      "edge": 33,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHCHI-26NOV29-B48.5",
+      "mercado": "48° to 49°",
+      "entrada": 5,
+      "p_mod": 51,
+      "edge": 46,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHNY-26NOV29-B53.5",
+      "mercado": "53° to 54°",
+      "entrada": 1,
+      "p_mod": 55,
+      "edge": 54,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26NOV29-B55.5",
+      "mercado": "55° to 56°",
+      "entrada": 1,
+      "p_mod": 20,
+      "edge": 19,
+      "motivo": "flag: SIN-RECORRIDO(TP 1¢ = entrada 1¢)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26NOV29-B57.5",
+      "mercado": "57° to 58°",
+      "entrada": 14,
+      "p_mod": 99,
+      "edge": 85,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26NOV29-T53",
+      "mercado": "52° or below",
+      "entrada": 1,
+      "p_mod": 24,
+      "edge": 23,
+      "motivo": "flag: SIN-RECORRIDO(TP 1¢ = entrada 1¢)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHDEN-26NOV29-B48.5",
+      "mercado": "48° to 49°",
+      "entrada": 37,
+      "p_mod": 63,
+      "edge": 26,
+      "motivo": "flag: BORDE-CERCANO(0.24°-del-corte)",
+      "partido": "DEN"
+    },
+    {
+      "ticker": "KXHIGHDEN-26NOV29-B50.5",
+      "mercado": "50° to 51°",
+      "entrada": 33,
+      "p_mod": 47,
+      "edge": 14,
+      "motivo": "flag: BORDE-CERCANO(0.24°-del-corte)",
+      "partido": "DEN"
+    }
+  ],
+  "candidatos_limpios": [
+    {
+      "ticker": "KXHIGHCHI-26NOV29-B50.5",
+      "lado": "YES",
+      "mercado": "50° to 51°",
+      "entrada": 3,
+      "p_mod": 12,
+      "edge": 9,
+      "tp": 4,
+      "stop": 2,
+      "max_pagable": 12,
+      "tamano": 1.52,
+      "partido": "CHI",
+      "flags": ""
+    },
+    {
+      "ticker": "KXHIGHNY-26NOV29-B59.5",
+      "lado": "NO",
+      "mercado": "59° to 60°",
+      "entrada": 89,
+      "p_mod": 100,
+      "edge": 11,
+      "tp": 97,
+      "stop": 69,
+      "max_pagable": 100,
+      "tamano": 16.42,
+      "partido": "NY",
+      "flags": ""
+    },
+    {
+      "ticker": "KXHIGHDEN-26NOV29-B52.5",
+      "lado": "YES",
+      "mercado": "52° to 53°",
+      "entrada": 3,
+      "p_mod": 11,
+      "edge": 8,
+      "tp": 4,
+      "stop": 2,
+      "max_pagable": 11,
+      "tamano": 1.35,
+      "partido": "DEN",
+      "flags": ""
+    }
+  ]
+}
