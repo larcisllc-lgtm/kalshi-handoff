@@ -1,0 +1,12 @@
+{
+  "modelo": "CLIMA",
+  "fecha": "2026-11-30",
+  "corrida_ts": "2026-11-30T15:55:13-0800",
+  "precios_ts": "2026-11-30T23:54:03+0000",
+  "hash_salida_motor": "c0120b3cb4e66235",
+  "archivo_predicciones": "2026-11-30-clima.md",
+  "tickers": [],
+  "picks": [],
+  "descartados": [],
+  "candidatos_limpios": []
+}
