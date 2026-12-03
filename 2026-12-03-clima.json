@@ -1,0 +1,55 @@
+{
+  "generado_ts": "2026-12-03T05:04:14-0800",
+  "motor": "CLIMA",
+  "fecha": "2026-12-03",
+  "tickets": [
+    {
+      "ticker": "KXHIGHLAX-26DEC03-B69.5",
+      "mercado": "69° to 70°",
+      "lado": "NO",
+      "entrada_sugerida_c": 89,
+      "prob_modelo": 97,
+      "edge_c": 8,
+      "max_pagable_c": 97,
+      "partido": "LAX",
+      "sharp_ok": true,
+      "sharp_nota": "sin sharp aplicable (clima)"
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC03-B59.5",
+      "mercado": "59° to 60°",
+      "lado": "NO",
+      "entrada_sugerida_c": 49,
+      "prob_modelo": 77,
+      "edge_c": 28,
+      "max_pagable_c": 77,
+      "partido": "CHI",
+      "sharp_ok": true,
+      "sharp_nota": "sin sharp aplicable (clima)"
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC03-B87.5",
+      "mercado": "87° to 88°",
+      "lado": "YES",
+      "entrada_sugerida_c": 6,
+      "prob_modelo": 13,
+      "edge_c": 7,
+      "max_pagable_c": 13,
+      "partido": "MIA",
+      "sharp_ok": true,
+      "sharp_nota": "sin sharp aplicable (clima)"
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC03-B77.5",
+      "mercado": "77° to 78°",
+      "lado": "NO",
+      "entrada_sugerida_c": 78,
+      "prob_modelo": 91,
+      "edge_c": 13,
+      "max_pagable_c": 91,
+      "partido": "AUS",
+      "sharp_ok": true,
+      "sharp_nota": "sin sharp aplicable (clima)"
+    }
+  ]
+}

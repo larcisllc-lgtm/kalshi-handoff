@@ -1,0 +1,297 @@
+{
+  "modelo": "CLIMA",
+  "fecha": "2026-12-03",
+  "corrida_ts": "2026-12-03T05:04:14-0800",
+  "precios_ts": "2026-12-03T13:04:09+0000",
+  "hash_salida_motor": "7c571ad9d5533a6b",
+  "archivo_predicciones": "2026-12-03-clima.md",
+  "tickers": [
+    "KXHIGHLAX-26DEC03-B69.5",
+    "KXHIGHCHI-26DEC03-B59.5",
+    "KXHIGHMIA-26DEC03-B87.5",
+    "KXHIGHAUS-26DEC03-B77.5"
+  ],
+  "picks": [
+    {
+      "ticker": "KXHIGHLAX-26DEC03-B69.5",
+      "lado": "NO",
+      "mercado": "69° to 70°",
+      "entrada": 89,
+      "p_mod": 97,
+      "edge": 8,
+      "tp": 97,
+      "stop": 69,
+      "max_pagable": 97,
+      "tamano": 11.99,
+      "razonamiento": "LAX maxima 2026-12-03 — NO \"69° to 70°\" a 89c; ensemble n=119 media 65.1deg, NWS 67deg, confianza alta; edge +8c",
+      "partido": "LAX",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 1
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC03-B59.5",
+      "lado": "NO",
+      "mercado": "59° to 60°",
+      "entrada": 49,
+      "p_mod": 77,
+      "edge": 28,
+      "tp": 60,
+      "stop": 38,
+      "max_pagable": 77,
+      "tamano": 9.1,
+      "razonamiento": "CHI maxima 2026-12-03 — NO \"59° to 60°\" a 49c; ensemble n=119 media 57.4deg, NWS 58deg, confianza alta; edge +28c",
+      "partido": "CHI",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 2
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC03-B87.5",
+      "lado": "YES",
+      "mercado": "87° to 88°",
+      "entrada": 6,
+      "p_mod": 13,
+      "edge": 7,
+      "tp": 7,
+      "stop": 5,
+      "max_pagable": 13,
+      "tamano": 0.6,
+      "razonamiento": "MIA maxima 2026-12-03 — YES \"87° to 88°\" a 6c; ensemble n=119 media 84.9deg, NWS 85deg, confianza media; edge +7c",
+      "partido": "MIA",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 3
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC03-B77.5",
+      "lado": "NO",
+      "mercado": "77° to 78°",
+      "entrada": 78,
+      "p_mod": 91,
+      "edge": 13,
+      "tp": 95,
+      "stop": 61,
+      "max_pagable": 91,
+      "tamano": 9.7,
+      "razonamiento": "AUS maxima 2026-12-03 — NO \"77° to 78°\" a 78c; ensemble n=119 media 80.9deg, NWS 80deg, confianza alta; edge +13c",
+      "partido": "AUS",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 4
+    }
+  ],
+  "descartados": [
+    {
+      "ticker": "KXHIGHLAX-26DEC03-B65.5",
+      "mercado": "65° to 66°",
+      "entrada": 28,
+      "p_mod": 41,
+      "edge": 13,
+      "motivo": "flag: BORDE-CERCANO(0.59°-del-corte)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC03-B67.5",
+      "mercado": "67° to 68°",
+      "entrada": 44,
+      "p_mod": 81,
+      "edge": 37,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC03-T65",
+      "mercado": "64° or below",
+      "entrada": 4,
+      "p_mod": 37,
+      "edge": 33,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC03-B57.5",
+      "mercado": "57° to 58°",
+      "entrada": 24,
+      "p_mod": 49,
+      "edge": 25,
+      "motivo": "correlacion: NO (+28c) es la unica expresion de CHI",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC03-B61.5",
+      "mercado": "61° to 62°",
+      "entrada": 80,
+      "p_mod": 99,
+      "edge": 19,
+      "motivo": "correlacion: NO (+28c) es la unica expresion de CHI",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC03-T57",
+      "mercado": "56° or below",
+      "entrada": 6,
+      "p_mod": 27,
+      "edge": 21,
+      "motivo": "correlacion: NO (+28c) es la unica expresion de CHI",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC03-B54.5",
+      "mercado": "54° to 55°",
+      "entrada": 65,
+      "p_mod": 74,
+      "edge": 9,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC03-B56.5",
+      "mercado": "56° to 57°",
+      "entrada": 45,
+      "p_mod": 98,
+      "edge": 53,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC03-T54",
+      "mercado": "53° or below",
+      "entrada": 5,
+      "p_mod": 72,
+      "edge": 67,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC03-B83.5",
+      "mercado": "83° to 84°",
+      "entrada": 21,
+      "p_mod": 36,
+      "edge": 15,
+      "motivo": "flag: BORDE-CERCANO(0.26°-del-corte)",
+      "partido": "MIA"
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC03-B85.5",
+      "mercado": "85° to 86°",
+      "entrada": 30,
+      "p_mod": 55,
+      "edge": 25,
+      "motivo": "flag: BORDE-CERCANO(0.26°-del-corte)",
+      "partido": "MIA"
+    },
+    {
+      "ticker": "KXHIGHDEN-26DEC03-B41.5",
+      "mercado": "41° to 42°",
+      "entrada": 45,
+      "p_mod": 81,
+      "edge": 36,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "DEN"
+    },
+    {
+      "ticker": "KXHIGHDEN-26DEC03-B43.5",
+      "mercado": "43° to 44°",
+      "entrada": 45,
+      "p_mod": 55,
+      "edge": 10,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "DEN"
+    },
+    {
+      "ticker": "KXHIGHDEN-26DEC03-B45.5",
+      "mercado": "45° to 46°",
+      "entrada": 2,
+      "p_mod": 24,
+      "edge": 22,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "DEN"
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC03-B79.5",
+      "mercado": "79° to 80°",
+      "entrada": 65,
+      "p_mod": 72,
+      "edge": 7,
+      "motivo": "flag: BORDE-CERCANO(0.64°-del-corte)",
+      "partido": "AUS"
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC03-B81.5",
+      "mercado": "81° to 82°",
+      "entrada": 27,
+      "p_mod": 45,
+      "edge": 18,
+      "motivo": "flag: BORDE-CERCANO(0.64°-del-corte)",
+      "partido": "AUS"
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC03-B83.5",
+      "mercado": "83° to 84°",
+      "entrada": 3,
+      "p_mod": 16,
+      "edge": 13,
+      "motivo": "correlacion: NO (+13c) es la unica expresion de AUS",
+      "partido": "AUS"
+    }
+  ],
+  "candidatos_limpios": [
+    {
+      "ticker": "KXHIGHLAX-26DEC03-B69.5",
+      "lado": "NO",
+      "mercado": "69° to 70°",
+      "entrada": 89,
+      "p_mod": 97,
+      "edge": 8,
+      "tp": 97,
+      "stop": 69,
+      "max_pagable": 97,
+      "tamano": 11.99,
+      "partido": "LAX",
+      "flags": ""
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC03-B59.5",
+      "lado": "NO",
+      "mercado": "59° to 60°",
+      "entrada": 49,
+      "p_mod": 77,
+      "edge": 28,
+      "tp": 60,
+      "stop": 38,
+      "max_pagable": 77,
+      "tamano": 9.1,
+      "partido": "CHI",
+      "flags": ""
+    },
+    {
+      "ticker": "KXHIGHMIA-26DEC03-B87.5",
+      "lado": "YES",
+      "mercado": "87° to 88°",
+      "entrada": 6,
+      "p_mod": 13,
+      "edge": 7,
+      "tp": 7,
+      "stop": 5,
+      "max_pagable": 13,
+      "tamano": 0.6,
+      "partido": "MIA",
+      "flags": ""
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC03-B77.5",
+      "lado": "NO",
+      "mercado": "77° to 78°",
+      "entrada": 78,
+      "p_mod": 91,
+      "edge": 13,
+      "tp": 95,
+      "stop": 61,
+      "max_pagable": 91,
+      "tamano": 9.7,
+      "partido": "AUS",
+      "flags": ""
+    }
+  ]
+}
