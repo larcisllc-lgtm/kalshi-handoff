@@ -1,31 +1,6 @@
 {
-  "generado_ts": "2026-12-04T11:34:21-0800",
-  "motor": "CLIMA",
+  "generado_ts": "2026-12-04T14:25:16-0800",
+  "motor": "MLB",
   "fecha": "2026-12-04",
-  "tickets": [
-    {
-      "ticker": "KXHIGHLAX-26DEC04-B67.5",
-      "mercado": "67° to 68°",
-      "lado": "NO",
-      "entrada_sugerida_c": 91,
-      "prob_modelo": 98,
-      "edge_c": 7,
-      "max_pagable_c": 98,
-      "partido": "LAX",
-      "sharp_ok": true,
-      "sharp_nota": "sin sharp aplicable (clima)"
-    },
-    {
-      "ticker": "KXHIGHAUS-26DEC04-B80.5",
-      "mercado": "80° to 81°",
-      "lado": "YES",
-      "entrada_sugerida_c": 5,
-      "prob_modelo": 15,
-      "edge_c": 10,
-      "max_pagable_c": 15,
-      "partido": "AUS",
-      "sharp_ok": true,
-      "sharp_nota": "sin sharp aplicable (clima)"
-    }
-  ]
+  "tickets": []
 }
