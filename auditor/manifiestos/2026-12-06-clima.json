@@ -1,0 +1,120 @@
+{
+  "modelo": "CLIMA",
+  "fecha": "2026-12-06",
+  "corrida_ts": "2026-12-06T11:00:52-0800",
+  "precios_ts": "2026-12-06T19:00:48+0000",
+  "hash_salida_motor": "862dfcbd76da9740",
+  "archivo_predicciones": "2026-12-06-clima.md",
+  "tickers": [
+    "KXHIGHDEN-26DEC06-B31.5"
+  ],
+  "picks": [
+    {
+      "ticker": "KXHIGHDEN-26DEC06-B31.5",
+      "lado": "NO",
+      "mercado": "31° to 32°",
+      "entrada": 51,
+      "p_mod": 70,
+      "edge": 19,
+      "tp": 62,
+      "stop": 40,
+      "max_pagable": 70,
+      "tamano": 6.39,
+      "razonamiento": "DEN maxima 2026-12-06 — NO \"31° to 32°\" a 51c; ensemble n=119 media 33.1deg, NWS 32deg, confianza alta; edge +19c",
+      "partido": "DEN",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 1
+    }
+  ],
+  "descartados": [
+    {
+      "ticker": "KXHIGHNY-26DEC06-B54.5",
+      "mercado": "54° to 55°",
+      "entrada": 35,
+      "p_mod": 57,
+      "edge": 22,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC06-B56.5",
+      "mercado": "56° to 57°",
+      "entrada": 7,
+      "p_mod": 16,
+      "edge": 9,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC06-T54",
+      "mercado": "53° or below",
+      "entrada": 43,
+      "p_mod": 74,
+      "edge": 31,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHDEN-26DEC06-B35.5",
+      "mercado": "35° to 36°",
+      "entrada": 4,
+      "p_mod": 15,
+      "edge": 11,
+      "motivo": "correlacion: NO (+19c) es la unica expresion de DEN",
+      "partido": "DEN"
+    },
+    {
+      "ticker": "KXHIGHPHIL-26DEC06-B56.5",
+      "mercado": "56° to 57°",
+      "entrada": 61,
+      "p_mod": 99,
+      "edge": 38,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "PHIL"
+    },
+    {
+      "ticker": "KXHIGHPHIL-26DEC06-B60.5",
+      "mercado": "60° to 61°",
+      "entrada": 5,
+      "p_mod": 46,
+      "edge": 41,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "PHIL"
+    },
+    {
+      "ticker": "KXHIGHPHIL-26DEC06-B62.5",
+      "mercado": "62° to 63°",
+      "entrada": 1,
+      "p_mod": 24,
+      "edge": 23,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "PHIL"
+    },
+    {
+      "ticker": "KXHIGHPHIL-26DEC06-T56",
+      "mercado": "55° or below",
+      "entrada": 79,
+      "p_mod": 100,
+      "edge": 21,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "PHIL"
+    }
+  ],
+  "candidatos_limpios": [
+    {
+      "ticker": "KXHIGHDEN-26DEC06-B31.5",
+      "lado": "NO",
+      "mercado": "31° to 32°",
+      "entrada": 51,
+      "p_mod": 70,
+      "edge": 19,
+      "tp": 62,
+      "stop": 40,
+      "max_pagable": 70,
+      "tamano": 6.39,
+      "partido": "DEN",
+      "flags": ""
+    }
+  ]
+}
