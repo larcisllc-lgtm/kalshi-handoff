@@ -1,0 +1,224 @@
+{
+  "modelo": "CLIMA",
+  "fecha": "2026-12-08",
+  "corrida_ts": "2026-12-07T16:16:47-0800",
+  "precios_ts": "2026-12-08T00:16:40+0000",
+  "hash_salida_motor": "16f59ae9eca17bad",
+  "archivo_predicciones": "2026-12-08-clima.md",
+  "tickers": [
+    "KXHIGHCHI-26DEC08-B49.5",
+    "KXHIGHNY-26DEC08-B51.5"
+  ],
+  "picks": [
+    {
+      "ticker": "KXHIGHCHI-26DEC08-B49.5",
+      "lado": "NO",
+      "mercado": "49° to 50°",
+      "entrada": 87,
+      "p_mod": 100,
+      "edge": 13,
+      "tp": 97,
+      "stop": 68,
+      "max_pagable": 100,
+      "tamano": 16.22,
+      "razonamiento": "CHI maxima 2026-12-08 — NO \"49° to 50°\" a 87c; ensemble n=119 media 44.5deg, NWS 47deg, confianza alta; edge +13c",
+      "partido": "CHI",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 1
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC08-B51.5",
+      "lado": "NO",
+      "mercado": "51° to 52°",
+      "entrada": 90,
+      "p_mod": 100,
+      "edge": 10,
+      "tp": 97,
+      "stop": 70,
+      "max_pagable": 100,
+      "tamano": 16.27,
+      "razonamiento": "NY maxima 2026-12-08 — NO \"51° to 52°\" a 90c; ensemble n=119 media 46.7deg, NWS 48deg, confianza alta; edge +10c",
+      "partido": "NY",
+      "flags": "",
+      "motivo_seleccion": "edge",
+      "idx": 2
+    }
+  ],
+  "descartados": [
+    {
+      "ticker": "KXHIGHLAX-26DEC08-B68.5",
+      "mercado": "68° to 69°",
+      "entrada": 2,
+      "p_mod": 27,
+      "edge": 25,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC08-B72.5",
+      "mercado": "72° to 73°",
+      "entrada": 41,
+      "p_mod": 98,
+      "edge": 57,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC08-B74.5",
+      "mercado": "74° to 75°",
+      "entrada": 84,
+      "p_mod": 100,
+      "edge": 16,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHLAX-26DEC08-T68",
+      "mercado": "67° or below",
+      "entrada": 1,
+      "p_mod": 44,
+      "edge": 43,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "LAX"
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC08-B43.5",
+      "mercado": "43° to 44°",
+      "entrada": 2,
+      "p_mod": 41,
+      "edge": 39,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC08-B45.5",
+      "mercado": "45° to 46°",
+      "entrada": 27,
+      "p_mod": 44,
+      "edge": 17,
+      "motivo": "flag: BORDE-CERCANO(0.20°-del-corte)",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC08-B47.5",
+      "mercado": "47° to 48°",
+      "entrada": 44,
+      "p_mod": 93,
+      "edge": 49,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHCHI-26DEC08-T43",
+      "mercado": "42° or below",
+      "entrada": 1,
+      "p_mod": 8,
+      "edge": 7,
+      "motivo": "flag: SIN-RECORRIDO(TP 1¢ = entrada 1¢)",
+      "partido": "CHI"
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC08-B45.5",
+      "mercado": "45° to 46°",
+      "entrada": 2,
+      "p_mod": 40,
+      "edge": 38,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC08-B47.5",
+      "mercado": "47° to 48°",
+      "entrada": 22,
+      "p_mod": 47,
+      "edge": 25,
+      "motivo": "flag: BORDE-CERCANO(0.11°-del-corte)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC08-B49.5",
+      "mercado": "49° to 50°",
+      "entrada": 32,
+      "p_mod": 92,
+      "edge": 60,
+      "motivo": "flag: SOSPECHOSO(revisar-a-mano)",
+      "partido": "NY"
+    },
+    {
+      "ticker": "KXHIGHDEN-26DEC08-B38.5",
+      "mercado": "38° to 39°",
+      "entrada": 21,
+      "p_mod": 47,
+      "edge": 26,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "DEN"
+    },
+    {
+      "ticker": "KXHIGHDEN-26DEC08-T41",
+      "mercado": "42° or above",
+      "entrada": 65,
+      "p_mod": 94,
+      "edge": 29,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "DEN"
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC08-B58.5",
+      "mercado": "58° to 59°",
+      "entrada": 17,
+      "p_mod": 45,
+      "edge": 28,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "AUS"
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC08-B60.5",
+      "mercado": "60° to 61°",
+      "entrada": 4,
+      "p_mod": 25,
+      "edge": 21,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "AUS"
+    },
+    {
+      "ticker": "KXHIGHAUS-26DEC08-T56",
+      "mercado": "55° or below",
+      "entrada": 43,
+      "p_mod": 95,
+      "edge": 52,
+      "motivo": "flag: CONFIANZA-BAJA (edges capados)",
+      "partido": "AUS"
+    }
+  ],
+  "candidatos_limpios": [
+    {
+      "ticker": "KXHIGHCHI-26DEC08-B49.5",
+      "lado": "NO",
+      "mercado": "49° to 50°",
+      "entrada": 87,
+      "p_mod": 100,
+      "edge": 13,
+      "tp": 97,
+      "stop": 68,
+      "max_pagable": 100,
+      "tamano": 16.22,
+      "partido": "CHI",
+      "flags": ""
+    },
+    {
+      "ticker": "KXHIGHNY-26DEC08-B51.5",
+      "lado": "NO",
+      "mercado": "51° to 52°",
+      "entrada": 90,
+      "p_mod": 100,
+      "edge": 10,
+      "tp": 97,
+      "stop": 70,
+      "max_pagable": 100,
+      "tamano": 16.27,
+      "partido": "NY",
+      "flags": ""
+    }
+  ]
+}
